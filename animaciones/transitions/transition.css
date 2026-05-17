@@ -1,0 +1,17 @@
+.padre, .hijo {
+   width: 250px;
+   height: 250px;
+}
+
+.padre {
+   background-color: red;
+}
+
+.hijo {
+   background-color: green;
+   transition: width 5s;
+}
+
+.hijo:hover {
+   width: 125px;
+}

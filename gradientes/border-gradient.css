@@ -1,0 +1,20 @@
+.caja{
+   width: 450px;
+   height: 450px;
+   margin: 30px auto;
+   background-color: #222;  
+}
+
+.border-gradient{
+      border: 6px solid transparent;
+
+      /* Gradiente en el borde */
+      border-image: linear-gradient(
+        45deg,
+        #ff006e,
+        #8338ec,
+        #3a86ff,
+        #00f5d4
+      );
+      border-image-slice: 1;
+}

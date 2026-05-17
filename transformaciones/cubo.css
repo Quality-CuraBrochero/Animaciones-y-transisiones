@@ -1,0 +1,54 @@
+.padre {
+    transform-style: preserve-3d;
+    position: relative;
+    transform: rotateY(0deg) rotateX(0deg) rotateZ(0deg);
+}
+.hijo{
+    width: 400px;
+    height: 400px;
+    position: absolute;
+}
+
+/*Inzquierda*/
+.cara1{
+    background-image: linear-gradient(
+      to bottom, 
+      red, 
+      blue);
+
+}
+/*Derecha*/
+.cara2{
+    background-image: linear-gradient(
+      to bottom, 
+      green, 
+      blue);
+}   
+/*Frente*/
+.cara3{
+    background-image: linear-gradient(
+      to bottom, 
+      green, 
+      orange);
+}
+/*Atras*/
+.cara4{
+    background-image: linear-gradient(
+      to bottom, 
+      red, 
+      violet);
+}
+/*Abajo*/
+.cara5{
+    background-image: linear-gradient(
+      to bottom, 
+      yellow, 
+      green);
+}
+/*Arriba*/
+.cara6{
+    background-image: linear-gradient(
+      to bottom, 
+      cyan, 
+      magenta);
+}

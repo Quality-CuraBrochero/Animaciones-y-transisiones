@@ -1,0 +1,19 @@
+.caja {
+   width: 450px;
+   height: 450px;
+   margin: 30px auto;
+}
+.radial-gradient{
+    background: radial-gradient(#e66465, #9198e5);
+}
+.radial-gradient-2 {
+   background: radial-gradient(closest-side, #3f87a6, #ebf8e1, #f69d3c);
+}
+.radial-gradient-3 {
+    background: radial-gradient(
+    circle at 100%,
+    #333333,
+    #333333 50%,
+    #eeeeee 75%,
+    #333333 75%);
+}

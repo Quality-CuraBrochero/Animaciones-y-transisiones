@@ -1,0 +1,22 @@
+.caja {
+   width: 450px;
+   height: 450px;
+   margin: 30px auto;
+}
+
+.conic-gradient{
+    background: conic-gradient(red, orange, yellow, green, blue);
+}
+.conic-gradient-2 {
+    background: conic-gradient(
+        from 0.25turn at 50% 30%,
+        #f69d3c,
+        10deg,
+        #3f87a6,
+        350deg,
+        #ebf8e1
+    );
+}
+.conic-gradient-3 {
+    background: conic-gradient(from 3.1416rad at 10% 50%, #e66465, #9198e5);
+}
